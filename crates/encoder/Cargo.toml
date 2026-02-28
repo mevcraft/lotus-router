@@ -1,0 +1,12 @@
+[package]
+name = "lotus-router-encoder"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Off-chain BBC encoder/decoder for the Lotus Router smart contract"
+
+[dependencies]
+alloy-primitives = "1"
+
+[dev-dependencies]
+proptest = "1"

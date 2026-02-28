@@ -341,7 +341,7 @@ library BBCEncoder {
         address receiver,
         uint256 tokenId
     ) internal pure returns (bytes memory) {
-        Action action = Action.TransferFromERC20;
+        Action action = Action.TransferFromERC721;
         uint8 tokenByteLen = byteLen(token);
         uint8 senderByteLen = byteLen(sender);
         uint8 receiverByteLen = byteLen(receiver);
